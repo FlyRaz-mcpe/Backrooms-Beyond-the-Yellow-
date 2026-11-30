@@ -1,17 +1,11 @@
 {
-  "name": "backrooms-multiplayer",
-  "version": "1.0.0",
-  "description": "Room-based WebSocket multiplayer server for the BACKROOMS Three.js game (Render free tier friendly)",
+  "name": "backrooms-multiplayer-server",
+  "version": "2.0.0",
+  "description": "Room server (public/private/locked, host, kick, start) for BACKROOMS: Beyond the Yellow Walls",
   "main": "server.js",
   "private": true,
   "license": "MIT",
-  "engines": {
-    "node": ">=18"
-  },
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "ws": "^8.18.0"
-  }
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
 }
